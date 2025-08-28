@@ -3,7 +3,7 @@ social network in react-native stack :)
 
 # Inicializar
 
-voce deverá escrever no gitBash
+para começar a funcionar voce deve escrever no gitBash
 
 ## para a rota do app-forum
 devSocial/app-forum
